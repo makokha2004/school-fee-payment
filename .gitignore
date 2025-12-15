@@ -1,0 +1,15 @@
+# Maven Backend
+target/
+*.jar
+.mvn/
+**/mvnw
+**/mvnw.cmd
+
+# React Frontend
+frontend/parent-portal/node_modules/
+frontend/parent-portal/build/
+
+# Database/IDE
+*.sqlite3
+.idea/
+.vscode/
